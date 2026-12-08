@@ -16,6 +16,17 @@ The analysis rules were written and frozen before any Gaia DR4 data were
 accessed. Gaia DR4 is scheduled for 2026-12-02. Until that date, the code
 can be run only on simulated data (`--dry-run`).
 
+## Phase B result (Dec 7, 2026)
+
+**Verdict: CLAIM EXCLUDED (strong).** Gaia DR4 epoch astrometry shows no sign of the proposed companion. The 95% upper mass limits are 3.29–3.77 Jupiter masses in all five period windows, below the pre-registered 5.3 MJup bar. The fit used 500 control stars and 91 Tabby transits, and gates G1–G4 all passed. Full result: [`writeup/phaseB_result.md`](writeup/phaseB_result.md) (figure: [`results/phaseB_fit.png`](results/phaseB_fit.png)).
+
+**Two post-hoc deviations**, both decided and approved after the data had been seen, and both disclosed:
+
+1. Parse-failure check: CCD samples Gaia marked unused (`used_by_agis_al=False`) are excluded from the 10% parse-failure check. Those samples were already excluded from the fit, so the data used in the fit is unchanged.
+2. Self-hash check: the v3 fitter, [`phaseB/02_fit_v3.py`](phaseB/02_fit_v3.py), checks its own hash (the latest `phaseB/02_fit_v3.py` line in [`results/hashes.txt`](results/hashes.txt)) instead of the frozen fitter's.
+
+Both are documented in [`results/phaseB_deviation_parse_check.md`](results/phaseB_deviation_parse_check.md). Notes on how the released DR4 data model differed from the draft the plan was written against are in [`results/phaseB_deviation_data_source.md`](results/phaseB_deviation_data_source.md). The model, statistic, thresholds, gates and control set are unchanged. The frozen pre-registration files and the frozen v2 fitter `phaseB/02_fit.py` are unchanged.
+
 ## Pre-registration versions
 
 Two versions of the rules are included, both as frozen, byte-identical

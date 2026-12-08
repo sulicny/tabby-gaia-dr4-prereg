@@ -17,3 +17,8 @@ bbdd624a375fe6d5215ad6ec79d4cf3d75760d59c811e93b14ea2270eab63e1c  results/foreca
 432664ad096b266eb67546215240ea2cbf0fe5a5e8af8c6131d25197d21f4a33  prereg_v2.md
 # v2 fitter (governs the Dec 2 analysis) frozen 2026-11-12T15:42:09-05:00
 5e79d81632f8500472c4a57295ec2e59c8046582bc6aa2307e424adbab45e783  phaseB/02_fit.py
+# Phase B post-data deviations, Dec 7, 2026 (America/Detroit, UTC-5). The frozen v2 entries above are unchanged.
+# v3 2026-12-07T19:05-05:00: phaseB/02_fit_v3.py = copy of frozen v2 02_fit.py + disclosed parse-check deviation (approved 2026-12-07 ~6:58 PM ET); see results/phaseB_deviation_parse_check.md.
+bb00423dfaaaad6a537161854b4feeaa5c3380d62db9bbe49edbb1411eecfc1d  phaseB/02_fit_v3.py
+# v3b 2026-12-07T19:14-05:00: 02_fit_v3.py after 2nd disclosed deviation (self-check looks up phaseB/02_fit_v3.py; approved 2026-12-07 ~7:12 PM ET). This latest v3 line is the one the v3 self-check uses and the version that produced writeup/phaseB_result.md.
+990a98d55278b6eb742052473dbe450e60cf9cc3657c8ab339e8ea91bd36c79c  phaseB/02_fit_v3.py
