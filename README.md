@@ -191,3 +191,7 @@ European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia),
 processed by the Gaia Data Processing and Analysis Consortium (DPAC).
 The official Gaia DR4 credit line and DOI should be added when they are
 posted at https://www.cosmos.esa.int/web/gaia/data-release-4.
+
+## About
+
+I'm Steve Ulicny, an independent researcher in the Jackson, Michigan area with an AWS background. I run a small open-data lab with AI agents (Claude, Codex and Gemini) that looks for investigations on free, open datasets. Pietro Miotti's write-up ["My AI Agents Found an Unmapped Maya Site"](https://pietromiotti.com/latest/maya-site/) is what inspired me to start the lab.
